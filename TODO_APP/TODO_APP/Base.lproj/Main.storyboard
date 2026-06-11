@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="13G-Uf-rhb">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="grouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="4p1-mB-DKh">
+                                <rect key="frame" x="0.0" y="187" width="390" height="643"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="taskCell" rowHeight="100" id="aDN-dV-pag" customClass="TaskCell">
+                                        <rect key="frame" x="0.0" y="55.333332061767578" width="390" height="100"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="aDN-dV-pag" id="a2s-2G-CEY">
+                                            <rect key="frame" x="0.0" y="0.0" width="390" height="100"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="foE-VS-qS7">
+                                                    <rect key="frame" x="0.0" y="0.0" width="77" height="90"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CWB-dY-sWa">
+                                                    <rect key="frame" x="85" y="-1" width="138" height="26"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="date" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="P8y-CV-u3T">
+                                                    <rect key="frame" x="279" y="-1" width="111" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Done" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0BM-lk-CRA">
+                                                    <rect key="frame" x="279" y="68" width="96" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="High" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="F8Z-q4-j2k">
+                                                    <rect key="frame" x="85" y="67" width="66" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Description" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="owq-RT-1ud">
+                                                    <rect key="frame" x="85" y="26" width="180" height="39"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                    <color key="textColor" systemColor="systemGrayColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="dateLabel" destination="P8y-CV-u3T" id="uno-vo-1QJ"/>
+                                            <outlet property="descLabel" destination="owq-RT-1ud" id="Ds2-bb-WNk"/>
+                                            <outlet property="nameLabel" destination="CWB-dY-sWa" id="hce-rc-15d"/>
+                                            <outlet property="priorityImageView" destination="foE-VS-qS7" id="xny-3t-b7t"/>
+                                            <outlet property="priorityLabel" destination="F8Z-q4-j2k" id="q4Y-Gs-rGt"/>
+                                            <outlet property="statusLabel" destination="0BM-lk-CRA" id="aw1-cF-oqR"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="fYI-ts-BkX"/>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="8KQ-cx-H08"/>
+                                </connections>
+                            </tableView>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" id="Ktn-0z-Ele">
+                                <rect key="frame" x="0.0" y="156" width="390" height="32"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <segments>
+                                    <segment title="All"/>
+                                    <segment title="To Do"/>
+                                    <segment title="In Progress"/>
+                                    <segment title="Done"/>
+                                    <segment title="Priority"/>
+                                </segments>
+                                <connections>
+                                    <action selector="segmentChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="1Ck-C7-Fqr"/>
+                                </connections>
+                            </segmentedControl>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="4p1-mB-DKh" secondAttribute="bottom" constant="14" id="Lc8-ud-6ah"/>
+                            <constraint firstItem="4p1-mB-DKh" firstAttribute="top" secondItem="Ktn-0z-Ele" secondAttribute="bottom" id="pZ2-eG-RBm"/>
+                            <constraint firstItem="4p1-mB-DKh" firstAttribute="trailing" secondItem="Ktn-0z-Ele" secondAttribute="trailing" id="rZM-Iv-Eyl"/>
+                            <constraint firstItem="4p1-mB-DKh" firstAttribute="leading" secondItem="Ktn-0z-Ele" secondAttribute="leading" id="tbo-T5-MvN"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="fa6-oj-tKG"/>
+                    <connections>
+                        <outlet property="segmentControl" destination="Ktn-0z-Ele" id="WkY-gC-fyO"/>
+                        <outlet property="tableView" destination="4p1-mB-DKh" id="wh6-0Q-lXS"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2596.9230769230767" y="-245.260663507109"/>
+        </scene>
+        <!--Add Task View Controller-->
+        <scene sceneID="524-D4-UtD">
+            <objects>
+                <viewController storyboardIdentifier="ATVC" id="jub-Al-M9J" customClass="AddTaskViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="pyj-kD-jWH">
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="djs-F9-OOt">
+                                <rect key="frame" x="16" y="93" width="59" height="39"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="efn-oT-if6">
+                                <rect key="frame" x="16" y="140" width="358" height="43.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="28"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Description" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xQP-3s-uD1">
+                                <rect key="frame" x="16" y="191" width="158" height="39"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="32"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="DFv-nx-4VO">
+                                <rect key="frame" x="16" y="238" width="358" height="427"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="427" id="ub3-e2-qbc"/>
+                                </constraints>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="5dD-zI-tlg">
+                                <rect key="frame" x="16" y="673" width="358" height="32"/>
+                                <segments>
+                                    <segment title="Low"/>
+                                    <segment title="Medium"/>
+                                    <segment title="High"/>
+                                </segments>
+                            </segmentedControl>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eIe-4w-j8g">
+                                <rect key="frame" x="16" y="747" width="358" height="39"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Add Task"/>
+                                <connections>
+                                    <action selector="addTaskBtn:" destination="jub-Al-M9J" eventType="touchUpInside" id="9aS-XK-FwF"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="8TI-YF-JZh"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="leading" secondItem="pyj-kD-jWH" secondAttribute="leadingMargin" id="01M-7B-2q1"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="top" secondItem="pyj-kD-jWH" secondAttribute="top" constant="191" id="6Gd-5L-8tD"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="leading" secondItem="efn-oT-if6" secondAttribute="leading" id="78a-Ir-x71"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="leading" secondItem="eIe-4w-j8g" secondAttribute="leading" id="7qC-E9-orf"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="leading" secondItem="djs-F9-OOt" secondAttribute="leading" id="Bf4-aL-eIf"/>
+                            <constraint firstItem="5dD-zI-tlg" firstAttribute="top" secondItem="DFv-nx-4VO" secondAttribute="bottom" constant="8" symbolic="YES" id="Bxt-cY-Xib"/>
+                            <constraint firstItem="8TI-YF-JZh" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="djs-F9-OOt" secondAttribute="trailing" symbolic="YES" id="DzF-34-dhf"/>
+                            <constraint firstItem="DFv-nx-4VO" firstAttribute="trailing" secondItem="efn-oT-if6" secondAttribute="trailing" id="FCM-vP-bKm"/>
+                            <constraint firstItem="efn-oT-if6" firstAttribute="top" secondItem="djs-F9-OOt" secondAttribute="bottom" constant="8" symbolic="YES" id="IYn-ea-dgM"/>
+                            <constraint firstItem="DFv-nx-4VO" firstAttribute="top" secondItem="xQP-3s-uD1" secondAttribute="bottom" constant="8" symbolic="YES" id="KMs-DB-Cha"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="leading" secondItem="5dD-zI-tlg" secondAttribute="leading" id="L6V-Br-w5U"/>
+                            <constraint firstItem="eIe-4w-j8g" firstAttribute="top" secondItem="5dD-zI-tlg" secondAttribute="bottom" constant="43" id="TlM-qb-BYn"/>
+                            <constraint firstItem="DFv-nx-4VO" firstAttribute="trailing" secondItem="5dD-zI-tlg" secondAttribute="trailing" id="WD3-zc-ep2"/>
+                            <constraint firstItem="DFv-nx-4VO" firstAttribute="trailing" secondItem="pyj-kD-jWH" secondAttribute="trailingMargin" id="WU8-CI-kvg"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="top" secondItem="efn-oT-if6" secondAttribute="bottom" constant="7.6666666666666572" id="d8F-6H-OXk"/>
+                            <constraint firstItem="DFv-nx-4VO" firstAttribute="trailing" secondItem="eIe-4w-j8g" secondAttribute="trailing" id="kiZ-Fr-Tlr"/>
+                            <constraint firstItem="xQP-3s-uD1" firstAttribute="leading" secondItem="DFv-nx-4VO" secondAttribute="leading" id="qsK-fn-NXW"/>
+                            <constraint firstItem="8TI-YF-JZh" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="xQP-3s-uD1" secondAttribute="trailing" symbolic="YES" id="vfm-L0-rah"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="descTextView" destination="DFv-nx-4VO" id="jNn-ze-eaq"/>
+                        <outlet property="nameTextField" destination="efn-oT-if6" id="Nyw-AF-0AH"/>
+                        <outlet property="prioritySegmentControl" destination="5dD-zI-tlg" id="dWx-Ng-bLk"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4Jz-Aj-GLR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1869" y="-245"/>
+        </scene>
+        <!--Edit Task View Controller-->
+        <scene sceneID="JJw-zp-pLV">
+            <objects>
+                <viewController storyboardIdentifier="etvc" id="DJq-KJ-KsB" customClass="EditTaskViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="1bw-pr-eP8">
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gmx-5P-4q3">
+                                <rect key="frame" x="16" y="120" width="52" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="28"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Description" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="39v-ec-clS">
+                                <rect key="frame" x="16" y="209" width="139" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="28"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="cGu-T9-5hE">
+                                <rect key="frame" x="16" y="162" width="358" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="nUY-M8-4vd">
+                                <rect key="frame" x="16" y="251" width="358" height="414"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="xAs-e7-aVX">
+                                <rect key="frame" x="16" y="673" width="358" height="32"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <segments>
+                                    <segment title="Low"/>
+                                    <segment title="Medium"/>
+                                    <segment title="High"/>
+                                </segments>
+                            </segmentedControl>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="2sK-5F-pFJ">
+                                <rect key="frame" x="16" y="711" width="358" height="32"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <segments>
+                                    <segment title="To Do"/>
+                                    <segment title="In Progress"/>
+                                    <segment title="Done"/>
+                                </segments>
+                            </segmentedControl>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="e6C-R8-56d"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <connections>
+                        <outlet property="descTextView" destination="nUY-M8-4vd" id="Eps-kU-pa8"/>
+                        <outlet property="prioritySegmentControl" destination="xAs-e7-aVX" id="Iqj-7b-GOK"/>
+                        <outlet property="statusSegmentControl" destination="2sK-5F-pFJ" id="7OO-dP-TbD"/>
+                        <outlet property="titleTextField" destination="cGu-T9-5hE" id="4kw-Ul-6iX"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yA5-HE-a5z" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1158.4615384615383" y="-245.260663507109"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="2O6-Vv-m2z">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="13G-Uf-rhb" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="QuZ-fT-zu0">
+                        <rect key="frame" x="0.0" y="47" width="390" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="1Py-lP-ZJ6"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="OWo-uh-EtX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3526.1538461538462" y="-245.260663507109"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGrayColor">
+            <color red="0.5568627451" green="0.5568627451" blue="0.57647058819999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
